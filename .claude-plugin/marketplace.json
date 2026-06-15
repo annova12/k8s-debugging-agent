@@ -1,5 +1,5 @@
 {
-  "name": "your-claude-plugins",
+  "name": "k8s-debugging-agent",
   "owner": {
     "name": "K Debugger Agent",
     "url": "https://github.com/annova12/k8s-debugging-agent"
