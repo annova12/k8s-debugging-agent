@@ -1,0 +1,9 @@
+{
+  "name": "k8s-tools",
+  "version": "0.1.0",
+  "description": "Kubernetes operations toolkit - read-only debugging agents and skills",
+  "author": {
+    "name": "K Debugger Agent",
+    "url": "https://github.com/annova12/k8s-debugging-agent"
+  }
+}

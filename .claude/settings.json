@@ -1,0 +1,16 @@
+{
+  "extraKnownMarketplaces": {
+    "k8s-debugging-agent": {
+      "source": {
+        "source": "github",
+        "repo": "annova12/k8s-debugging-agent"
+      }
+    },
+    "victoriametrics-tools": {
+      "source": {
+        "source": "github",
+        "repo": "VictoriaMetrics/skills"
+      }
+    }
+  }
+}

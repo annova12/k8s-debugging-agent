@@ -1,0 +1,21 @@
+{
+  "name": "your-claude-plugins",
+  "owner": {
+    "name": "K Debugger Agent",
+    "url": "https://github.com/annova12/k8s-debugging-agent"
+  },
+  "metadata": {
+    "description": "DevOps team Claude Code plugins for Kubernetes operations and debugging",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "k8s-tools",
+      "source": "./plugins/k8s-tools",
+      "description": "Read-only Kubernetes debugging agents with VictoriaMetrics/VictoriaLogs/Alertmanager integration",
+      "version": "0.1.0",
+      "category": "devops",
+      "tags": ["kubernetes", "debugging", "observability", "victoriametrics"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+.claude/local/
+.claude/conversations/
+.claude/sessions/
+.claude/cache/
+.claude/settings.local.json
+.claude/*.local.json
+.env
+.env.local
